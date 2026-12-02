@@ -1,0 +1,75 @@
+{
+  "candidate_profile": {
+    "name": "Srividya Bolisetti",
+    "target_roles": [
+      "Software Engineer",
+      "Senior Software Engineer",
+      "Full Stack Developer",
+      "Python Backend Developer",
+      "Java Spring Boot Developer",
+      "Frontend Developer (React / Angular)"
+    ],
+    "target_companies": [
+      "PwC",
+      "EY",
+      "KPMG",
+      "Accenture",
+      "Publicis Sapient",
+      "EPAM Systems",
+      "Thoughtworks",
+      "GlobalLogic",
+      "ServiceNow",
+      "Salesforce",
+      "JPMorgan Chase",
+      "Wells Fargo",
+      "TCS",
+      "Infosys"
+    ],
+    "location_preference": "Remote / Hybrid (Hyderabad / Bengaluru)",
+    "primary_skills": [
+      "Python",
+      "Flask",
+      "Java",
+      "Spring Boot",
+      "React",
+      "Angular",
+      "JavaScript",
+      "SQL",
+      "Microservices",
+      "REST APIs",
+      "GitHub",
+      "Bitbucket",
+      "Postman",
+      "JMeter",
+      "Jasper Reports"
+    ],
+    "experience_years": 5,
+    "current_stack_focus": "Full Stack and Backend Enterprise Application Development with Python, Flask, Java, Spring Boot, Microservices, SQL, React, and Angular.",
+    "salary_expectation_usd": "",
+    "languages": [
+      "English (Fluent)"
+    ],
+    "portfolio_highlights": [
+      "5+ years of experience in enterprise application development across Python/Flask, Java/Spring Boot, Microservices, SQL, React, and Angular.",
+      "Built and optimized Python/Flask backend APIs and React/Angular UI components for the Fulfillment Digital Hub (FDH) platform.",
+      "Developed Java/Spring Boot microservices, SQL database objects, and production fixes for Electronic Bunker Delivery Note (eBDN) and Integrated Ship Management System (ISMS); recipient of the WCS Performer Award."
+    ],
+    "resume_draft_file": "inputs/srividya-bolisetti-resume.md"
+  },
+  "search_parameters": {
+    "job_sources": [
+      "Naukri",
+      "LinkedIn",
+      "Instahyre",
+      "Foundit",
+      "Wellfound",
+      "RemoteOK",
+      "GitHub Rising Jobs",
+      "HackerNews Who is Hiring"
+    ],
+    "min_fit_score": 65,
+    "reject_stale_days": 21,
+    "strict_security_filtering": true,
+    "tailor_cv_format": "Markdown / ATS-Friendly PDF"
+  }
+}

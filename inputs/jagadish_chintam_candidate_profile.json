@@ -1,0 +1,77 @@
+{
+  "candidate_profile": {
+    "name": "Jagadish Chintam",
+    "target_roles": [
+      "Storage Administrator",
+      "Senior Storage Administrator",
+      "SAN/NAS Administrator",
+      "Backup and Storage Engineer",
+      "Private Cloud Infrastructure Engineer"
+    ],
+    "target_companies": [
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "HCLTech",
+      "Accenture",
+      "Cognizant",
+      "Capgemini",
+      "DXC Technology",
+      "Kyndryl",
+      "Dell Technologies",
+      "NetApp",
+      "HPE",
+      "JPMorgan Chase",
+      "Wells Fargo"
+    ],
+    "location_preference": "Hyderabad, Telangana / Hybrid / Remote",
+    "primary_skills": [
+      "SAN",
+      "NAS",
+      "LUN Provisioning",
+      "Volume Management",
+      "Storage Capacity Management",
+      "Rubrik",
+      "Backup Management",
+      "Data Restoration Support",
+      "Incident Management",
+      "Change Management",
+      "Root-Cause Analysis",
+      "Storage Firmware Upgrades",
+      "Grafana",
+      "Power BI",
+      "ControlUp",
+      "Checkmk",
+      "JIRA",
+      "Jenkins"
+    ],
+    "experience_years": 4.5,
+    "current_stack_focus": "Enterprise Storage Administration and Private Cloud Infrastructure across SAN, NAS, LUN provisioning, capacity planning, Rubrik backup/recovery, P1/P2 incident resolution, and storage firmware upgrades.",
+    "salary_expectation_usd": "",
+    "languages": [
+      "English (Fluent)"
+    ],
+    "portfolio_highlights": [
+      "4.5+ years of experience managing enterprise SAN and NAS storage, backup, and private cloud infrastructure.",
+      "Handled P1 and P2 storage latency, performance, and connectivity incidents alongside Linux, Windows, and database teams, as well as global hardware vendor escalations.",
+      "Managed Rubrik backups and data restores, storage firmware/software upgrades, EMSA emergency changes, and monitoring via Grafana, Power BI, ControlUp, and Checkmk."
+    ],
+    "resume_draft_file": "inputs/jagadish-chintam-resume.md"
+  },
+  "search_parameters": {
+    "job_sources": [
+      "Naukri",
+      "LinkedIn",
+      "Instahyre",
+      "Foundit",
+      "Wellfound",
+      "RemoteOK",
+      "GitHub Rising Jobs",
+      "HackerNews Who is Hiring"
+    ],
+    "min_fit_score": 65,
+    "reject_stale_days": 21,
+    "strict_security_filtering": true,
+    "tailor_cv_format": "Markdown / ATS-Friendly PDF"
+  }
+}

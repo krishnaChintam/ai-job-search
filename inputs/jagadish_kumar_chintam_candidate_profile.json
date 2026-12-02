@@ -1,0 +1,76 @@
+{
+  "candidate_profile": {
+    "name": "Jagadish Kumar Chintam",
+    "target_roles": [
+      "Salesforce Developer",
+      "Senior Salesforce Developer",
+      "Salesforce Lightning Developer",
+      "Salesforce Administrator & Developer",
+      "Salesforce Consultant"
+    ],
+    "target_companies": [
+      "Salesforce",
+      "Deloitte",
+      "PwC",
+      "EY",
+      "KPMG",
+      "Accenture",
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "Cognizant",
+      "Capgemini",
+      "Publicis Sapient",
+      "EPAM Systems",
+      "GlobalLogic"
+    ],
+    "location_preference": "Remote / Hybrid (Hyderabad / Bengaluru)",
+    "primary_skills": [
+      "Salesforce",
+      "Apex",
+      "Apex Triggers",
+      "Batch Apex",
+      "Lightning Web Components (LWC)",
+      "Aura Components",
+      "Visualforce",
+      "SOQL",
+      "SOSL",
+      "Flows",
+      "Sales Cloud",
+      "Service Cloud",
+      "Experience Cloud",
+      "Omni-Channel",
+      "REST and SOAP Web Services",
+      "Data Loader",
+      "Classic to Lightning Migration"
+    ],
+    "experience_years": 4,
+    "current_stack_focus": "Salesforce Development and Administration with Apex, Lightning Web Components (LWC), Flows, Sales Cloud, Service Cloud, Experience Cloud, REST/SOAP integrations, and Classic to Lightning migrations.",
+    "salary_expectation_usd": "",
+    "languages": [
+      "English (Fluent)"
+    ],
+    "portfolio_highlights": [
+      "4+ years of Salesforce development and administration experience at Tata Consultancy Services (TCS) for global enterprise clients including Pfizer, VinFast Europe, and Hewlett Packard.",
+      "Built custom Apex classes, triggers, Batch Apex, Flows, and Lightning Web Components (including AWS web service integration) while maintaining 90%+ test code coverage.",
+      "Led Classic to Lightning migrations, Experience Cloud and Omni-Channel setups, and legacy-to-Salesforce data migrations using Informatica, Data Loader, and Import Wizard."
+    ],
+    "resume_draft_file": "inputs/jagadish-kumar-chintam-resume.md"
+  },
+  "search_parameters": {
+    "job_sources": [
+      "Naukri",
+      "LinkedIn",
+      "Instahyre",
+      "Foundit",
+      "Wellfound",
+      "RemoteOK",
+      "GitHub Rising Jobs",
+      "HackerNews Who is Hiring"
+    ],
+    "min_fit_score": 65,
+    "reject_stale_days": 21,
+    "strict_security_filtering": true,
+    "tailor_cv_format": "Markdown / ATS-Friendly PDF"
+  }
+}
